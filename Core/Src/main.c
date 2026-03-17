@@ -18,6 +18,7 @@
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
+#include <stdio.h>
 #include "cmsis_os.h"
 
 /* Private includes ----------------------------------------------------------*/
@@ -63,7 +64,7 @@ void Task2_App(void const * argument);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-
+extern void initialise_monitor_handles(void);
 /* USER CODE END 0 */
 
 /**
@@ -74,7 +75,10 @@ int main(void)
 {
 
   /* USER CODE BEGIN 1 */
+	initialise_monitor_handles();
 
+	printf("Hello World!\n");
+	HAL_Delay(1000);
   /* USER CODE END 1 */
 
   /* MCU Configuration--------------------------------------------------------*/
